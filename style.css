@@ -1,0 +1,226 @@
+nav button span {
+    color: var(--bs-primary);
+    transition: 250ms;
+}
+
+nav button span:hover {
+    color: var(--bs-light);
+    transition: 250ms;
+}
+
+.carousel-indicators [class*="active"] {
+    background-color: var(--bs-primary);
+}
+
+[class*="carousel-item"] h2 {
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+
+[class*="carousel-item"] a {
+    padding: 0.75rem 1.5rem;
+}
+
+#carousel-item-1 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(./img/SLA-30-04-16-23.jpg);
+}
+
+#carousel-item-2 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(./img/Participants-playing-a-networking-game.jpg);
+}
+
+#carousel-item-3 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(./img/Helen-Gichohi-MD-of-Equity-Group-Foundation.jpg);
+}
+
+[id*="carousel-item-"] {
+    background-size: cover;
+    padding: 11rem;
+    max-height: 80vh;
+}
+
+#stats-section {
+    background-image: url(./img/pattern-bg.jpg);
+    background-size: contain;
+    padding: 4rem 7rem;
+}
+
+#stats-header {
+    font-size: 1.125rem;
+}
+
+[class*="stat-card"] h2 {
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+[class*="stat-card"] p {
+    font-size: 1.125rem;
+}
+
+#featured-section {
+    background-color: var(--bs-gray-300);
+}
+
+#featured-section h5 {
+    font-weight: 700;
+}
+
+[class*="featured-card"] img {
+    width: 70%;
+    filter: opacity(0.5);
+}
+
+#benefits-section {
+    padding: 4rem 7rem;
+}
+
+#benefits-badge {
+    background-color: #c0e7ff;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+#benefits-title h2 {
+    font-size: 2.75rem;
+    font-weight: 700;
+}
+
+#benefits-button-div {
+    display: flex;
+    justify-content: end;
+}
+
+#benefits-button-div a {
+    padding: 1rem;
+}
+
+.benefit-card-img-div img {
+    max-width: 3rem;
+}
+
+[class*="benefit-card-text-div"] h5 {
+    font-weight: 700;
+}
+
+#sla-section {
+    padding: 5rem;
+}
+
+[class*="sla-subsection"] {
+    padding: 2.5rem 5rem;
+    gap: 5rem;
+}
+
+.sla-img-container img {
+    max-width: 20rem;
+    height: auto;
+}
+
+.sla-text-container h2 {
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.sla-text-container p {
+    font-size: 1.125rem;
+}
+
+.sla-text-container a {
+    background-color: var(--bs-black);
+}
+
+a[class*="btn"] {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    gap: 5px;
+}
+
+#upcoming-section {
+    padding: 4rem 7rem;
+}
+
+#upcoming-badge {
+    background-color: #c0e7ff;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+#upcoming-button-div {
+    display: flex;
+    justify-content: end;
+}
+
+#upcoming-title h2 {
+    font-size: 2.75rem;
+    font-weight: 700;
+}
+
+#upcoming-button-div a {
+    padding: 1rem;
+}
+
+.upcoming-card-text-div {
+    padding: 1rem 0;
+    font-size: 1.125rem;
+    font-weight: 700;
+}
+
+#newsletter-section {
+    background-color: #0087DB;
+    background-image: url(./img/pattern.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 5rem 0;
+}
+
+#newsletter-section h2 {
+    color: white;
+    font-weight: 700;
+    padding: 3rem 0;
+}
+
+#email-input {
+    padding: 1%;
+    width: 100%;
+    border: none;
+    background-color: transparent;
+}
+
+#email-input-div button {
+    background-color: #579af6;
+    border: #579af6 solid 5px;
+}
+
+footer {
+    background-color: var(--bs-black);
+}
+
+#footer-content {
+    padding: 4rem 5rem;
+}
+
+#footer-content h5 {
+    font-weight: 600;
+}
+
+#footer-content ul li {
+    font-weight: 600;
+}
+
+#footer-head h5 {
+    padding-top: 3rem;
+    padding-bottom: 1rem;
+}
+
+#footer-body ul {
+    list-style: none;
+}
+
+#footer-bottom span {
+    font-family: "Open Sans", sans-serif;
+    font-size: 0.85rem;
+    font-weight: 100;
+}

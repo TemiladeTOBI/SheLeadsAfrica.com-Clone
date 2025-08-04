@@ -1,0 +1,76 @@
+nav {
+    background-color: rgba(0, 139, 139, 0.507);
+}
+
+[id*="carousel-item-"] {
+    padding: 2rem 6rem;
+    min-height: 80vh;
+    max-height: 80vh;
+}
+
+#stats-section {
+    padding: 4rem 1rem;
+}
+
+#featured-section {
+    min-width: 100%;
+}
+
+[class*="featured-card"] img {
+    width: 40%;
+    filter: opacity(0.5);
+}
+
+#benefits-section {
+    padding: 4rem 1rem;
+}
+
+#benefit-card-text-div {
+    padding: 0 1rem;
+}
+
+#sla-section {
+    padding: 1rem;
+}
+
+[class*="sla-subsection"] {
+    padding: 2.5rem 2rem;
+    gap: 5rem;
+}
+
+.sla-img-container img {
+    max-width: 15rem;
+    height: auto;
+}
+
+.sla-text-container h2 {
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.sla-text-container p {
+    font-size: 1.125rem;
+}
+
+#upcoming-section {
+    padding: 4rem 1rem;
+}
+
+#upcoming-grid {
+    padding: 1rem;
+}
+
+#footer-content {
+    padding: 4rem 2rem;
+    margin: auto;
+}
+
+#footer-head div {
+    display: flex;
+    justify-content: center;
+}
+
+#footer-body div {
+    display: flex;
+    justify-content: center;
+}

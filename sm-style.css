@@ -1,0 +1,101 @@
+nav {
+    background-color: rgba(0, 139, 139, 0.75);
+}
+
+[class*="carousel-item"] h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+[class*="carousel-item"] a {
+    padding: 0.75rem 1.5rem;
+}
+
+[id*="carousel-item-"] {
+    padding: 4rem 3rem;
+    min-height: 80vh;
+    max-height: 80vh;
+}
+
+#stats-section {
+    padding: 4rem 1rem;
+}
+
+#featured-section {
+    min-width: 100%;
+}
+
+[class*="featured-card"] img {
+    width: 70%;
+    filter: opacity(0.5);
+}
+
+#benefits-section {
+    padding: 4rem 1rem;
+}
+
+#benefits-button-div {
+    display: block;
+}
+
+[class*="benefit-card-subdiv"] {
+    flex-direction: column;
+}
+
+[class*="benefit-card-img-div"] {
+    text-align: center;
+}
+
+.benefit-card-img-div img {
+    max-width: 5rem;
+}
+
+[class*="sla-subsection"] {
+    padding: 2.5rem 1rem;
+    gap: 1rem;
+    flex-direction: column;
+}
+
+#sla-section {
+    padding: 1rem;
+}
+
+[class*="sla-subsection"] {
+    padding: 2.5rem 0.5rem;
+    flex-direction: column;
+}
+
+.sla-img-container{
+    text-align: center;
+}
+
+.sla-text-container h2 {
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.sla-text-container p {
+    font-size: 1.125rem;
+}
+
+#upcoming-section {
+    padding: 4rem 1rem;
+}
+
+#upcoming-button-div {
+    display: flex;
+    justify-content: start;
+}
+
+#upcoming-grid {
+    padding: 2rem 1rem;
+    flex-direction: column;
+}
+
+#footer-content {
+    padding: 4rem 2rem;
+}
+
+#footer-body ul {
+    padding: 0;
+}
